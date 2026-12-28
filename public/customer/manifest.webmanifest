@@ -1,1 +1,19 @@
-{"id":"/customer/","name":"Chris Barbershop","short_name":"Chris Barbershop","start_url":"/customer/","scope":"/customer/","display":"standalone","background_color":"#fbf8f0","theme_color":"#b68a3a","description":"Live barbershop queue and haircut booking","icons":[{"src":"https://images.pexels.com/photos/7697667/pexels-photo-7697667.jpeg?auto=compress&cs=tinysrgb&w=512&h=512&fit=crop&crop=faces&v=2","sizes":"512x512","type":"image/jpeg","purpose":"any"},{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "id": "/customer/",
+  "name": "Chris Barbershop",
+  "short_name": "Chris Barbershop",
+  "start_url": "/customer/",
+  "scope": "/customer/",
+  "display": "standalone",
+  "background_color": "#fbf8f0",
+  "theme_color": "#b68a3a",
+  "description": "Live barbershop queue and haircut booking",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
