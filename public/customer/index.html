@@ -1,7 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#b68a3a"><title>Chris Barber Shop</title><link rel="manifest" href="/customer/manifest.webmanifest"><link rel="icon" type="image/png" href="/assets/chris-barber-icon.png?v=1"><link rel="apple-touch-icon" href="/assets/chris-barber-icon.png?v=1"><link rel="stylesheet" href="/assets/style.css"></head>
 <body><main class="shell">
-<header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true">✦</div><div><div id="shopName">GOLDLINE BARBER</div><small>THE ART OF A FRESH CUT</small></div></div><div style="display:flex;gap:8px;align-items:center"><span class="pill"><span class="dot" style="display:inline-block"></span> LIVE QUEUE</span><button id="installBtn" class="install hidden">＋ Install app</button></div></header>
+<header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true">
+<svg viewBox="0 0 42 42" role="img" focusable="false">
+<defs><clipPath id="poleClip"><rect x="19" y="5" width="13" height="32" rx="3.5"/></clipPath></defs>
+<path d="M8 12.5a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-2.2a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6Z" fill="#e2c47e"/>
+<path d="M10.7 11.5 17 17.8m-6.3 0L17 11.5" stroke="#e2c47e" stroke-width="2" stroke-linecap="round"/>
+<path d="M17 17.8 13.8 21" stroke="#e2c47e" stroke-width="2" stroke-linecap="round"/>
+<rect x="19" y="5" width="13" height="32" rx="3.5" fill="#f8f3e8" stroke="#e2c47e" stroke-width="1.4"/>
+<g clip-path="url(#poleClip)" stroke="#b68a3a" stroke-width="4.2">
+<path d="M14 12 27 0M17 23 36 4M17 35 37 15M24 43 38 29"/>
+</g>
+<path d="M18 7h15M18 35h15" stroke="#e2c47e" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="25.5" cy="3.5" r="2" fill="#e2c47e"/><circle cx="25.5" cy="38.5" r="2" fill="#e2c47e"/>
+</svg></div><div><div id="shopName">GOLDLINE BARBER</div><small>THE ART OF A FRESH CUT</small></div></div><div style="display:flex;gap:8px;align-items:center"><span class="pill"><span class="dot" style="display:inline-block"></span> LIVE QUEUE</span><button id="installBtn" class="install hidden">＋ Install app</button></div></header>
 <section class="hero"><div><div class="eyebrow">Your time matters</div><h1>Skip the guesswork.<br><span style="color:var(--gold)">Know your place.</span></h1><p>Join the line, track your turn in real time, or reserve a time that works for you. Your fresh cut starts here.</p><div class="actions"><button class="btn btn-gold" id="joinHero">Join the queue</button><button class="btn btn-light" id="bookHero">Book a time</button></div></div><img class="hero-art" src="/assets/barber-hero.jpg" alt="African barber giving a customer a fresh fade in a modern African barbershop" loading="eager"></section>
 <div class="section-title"><div><div class="eyebrow">Your visit</div><h2>Queue & appointments</h2></div><div class="tabs"><button class="tab active" id="queueTab">Live queue</button><button class="tab" id="bookingTab">Book ahead</button></div></div>
 <section id="queueView" class="grid">
