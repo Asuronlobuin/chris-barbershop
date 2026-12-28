@@ -8,7 +8,8 @@ export default {
     // through this Worker, so app icons remain same-origin for browsers/PWAs.
     if (incoming.pathname === "/assets/chris-barber-icon.png") {
       const iconUrl = new URL("/assets/chris-barber-icon.png", HATCHABLE_ORIGIN);
-      const response = await fetch(iconUrl.toString(), request);
+      const iconRequest = new Request(iconUrl.toString(), request);
+      const response = await fetch(iconRequest);
       const headers = new Headers(response.headers);
       headers.set("Cache-Control", "public, max-age=86400");
       return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
