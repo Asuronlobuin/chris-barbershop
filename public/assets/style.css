@@ -174,3 +174,65 @@ button{min-height:44px;touch-action:manipulation}
   .section-title{margin-top:1px}
 }
 @media(max-width:380px){.hero{grid-template-columns:minmax(0,1fr) 88px;min-height:78px;max-height:84px}.hero-art{width:88px;height:62px;max-height:62px}.hero h1{font-size:17px}}
+/* Barber app phone layout: allow the full PIN screen and dashboard to scroll.
+   The fixed-height, overflow-hidden layout above is intended only for the customer queue screen. */
+@media(max-width:600px){
+  html:has(body.barber-page),body.barber-page{
+    height:auto;
+    min-height:100%;
+    overflow-x:hidden;
+    overflow-y:auto;
+    overscroll-behavior:auto;
+  }
+  body.barber-page .shell{
+    width:100%;
+    height:auto;
+    min-height:100dvh;
+    max-height:none;
+    overflow:visible;
+    display:block;
+    padding: max(12px,env(safe-area-inset-top)) 12px calc(32px + env(safe-area-inset-bottom));
+  }
+  body.barber-page .topbar{
+    flex-wrap:wrap;
+    align-items:center;
+    margin-bottom:14px;
+  }
+  body.barber-page .topbar>div:last-child{
+    width:auto;
+    flex:1 1 auto;
+    justify-content:flex-end;
+  }
+  body.barber-page .hero{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr);
+    max-height:none;
+    min-height:0;
+    padding:17px;
+    gap:14px;
+  }
+  body.barber-page .hero .eyebrow,
+  body.barber-page .hero p,
+  body.barber-page .hero .actions{
+    display:initial!important;
+  }
+  body.barber-page .hero .actions{
+    display:grid!important;
+    grid-template-columns:1fr;
+  }
+  body.barber-page .hero-art{
+    display:block!important;
+    width:100%;
+    height:auto;
+    max-height:190px;
+    object-fit:cover;
+  }
+  body.barber-page #dashboard:not(.hidden){
+    display:block;
+    overflow:visible;
+  }
+  body.barber-page .foot{
+    display:block;
+    margin-top:24px;
+  }
+}
