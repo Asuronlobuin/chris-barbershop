@@ -3,6 +3,17 @@ const HATCHABLE_ORIGIN = "https://goldline-barber.hatchable.site";
 export default {
   async fetch(request, env) {
     const incoming = new URL(request.url);
+
+    // Serve the new barber illustration from the published Hatchable asset
+    // through this Worker, so app icons remain same-origin for browsers/PWAs.
+    if (incoming.pathname === "/assets/chris-barber-icon.png") {
+      const iconUrl = new URL("/assets/chris-barber-icon.png", HATCHABLE_ORIGIN);
+      const response = await fetch(iconUrl.toString(), request);
+      const headers = new Headers(response.headers);
+      headers.set("Cache-Control", "public, max-age=86400");
+      return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+    }
+
     const isBackendRequest =
       incoming.pathname === "/api" ||
       incoming.pathname.startsWith("/api/") ||
