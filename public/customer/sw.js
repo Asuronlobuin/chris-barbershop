@@ -1,4 +1,4 @@
-const CACHE='chris-customer-v4';
+const CACHE='chris-customer-v5';
 const CORE=['/customer/','/customer/manifest.webmanifest','/customer/app.js','/assets/style.css','/assets/icon.svg','/assets/barber-hero.jpg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key))))));
