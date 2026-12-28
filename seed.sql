@@ -1,0 +1,1 @@
+INSERT INTO shop_settings (id) VALUES (true) ON CONFLICT (id) DO NOTHING;

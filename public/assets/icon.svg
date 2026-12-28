@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2ad"/><stop offset=".24" stop-color="#d99a27"/><stop offset=".52" stop-color="#fff0a0"/><stop offset=".78" stop-color="#9b5c08"/><stop offset="1" stop-color="#f6ca58"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#8c9aa5"/><stop offset="1" stop-color="#f7f7f7"/></linearGradient>
+ <linearGradient id="pole" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#991c22"/><stop offset=".3" stop-color="#f7f7f7"/><stop offset=".68" stop-color="#1451a4"/><stop offset="1" stop-color="#991c22"/></linearGradient>
+ <radialGradient id="bg" cx=".3" cy=".2" r=".9"><stop stop-color="#333"/><stop offset=".55" stop-color="#111"/><stop offset="1" stop-color="#030303"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="round"><rect x="8" y="8" width="496" height="496" rx="108"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+ <rect width="512" height="512" fill="url(#bg)"/>
+ <circle cx="256" cy="214" r="190" fill="none" stroke="#8c5b12" stroke-width="24" opacity=".55"/>
+ <circle cx="256" cy="214" r="184" fill="none" stroke="url(#gold)" stroke-width="12"/>
+ <g filter="url(#shadow)">
+  <rect x="214" y="66" width="84" height="245" rx="25" fill="url(#pole)" stroke="url(#gold)" stroke-width="9"/>
+  <path d="M220 93l72 53M220 160l72 53M220 227l72 53" stroke="#fff" stroke-width="18" opacity=".9"/>
+  <path d="M220 93l72 53M220 160l72 53M220 227l72 53" stroke="#d21f2b" stroke-width="9"/>
+  <path d="M220 126l72 53M220 193l72 53M220 260l50 37" stroke="#1554b4" stroke-width="9"/>
+  <path d="M207 67q49-45 98 0v22H207z" fill="url(#gold)" stroke="#75480b" stroke-width="6"/>
+  <path d="M207 308h98v24h-98z" fill="url(#gold)" stroke="#75480b" stroke-width="5"/>
+ </g>
+ <g filter="url(#shadow)" fill="none" stroke="url(#steel)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M85 140l248 201M86 340L332 140"/>
+  <circle cx="105" cy="363" r="43" stroke="url(#gold)" stroke-width="15"/>
+  <circle cx="356" cy="116" r="40" stroke="url(#gold)" stroke-width="15"/>
+  <path d="M335 340l89 77M330 340l-90 82"/>
+ </g>
+ <path d="M40 350Q256 315 472 350V462Q256 512 40 462Z" fill="#080808" stroke="url(#gold)" stroke-width="12" filter="url(#shadow)"/>
+ <text x="256" y="405" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="70" fill="url(#gold)" stroke="#4d2e06" stroke-width="2">Chris</text>
+ <text x="256" y="447" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" letter-spacing="3" font-size="26" fill="url(#steel)">BARBER SHOP</text>
+ <path d="M168 472h176" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+</g>
+<rect x="8" y="8" width="496" height="496" rx="108" fill="none" stroke="url(#gold)" stroke-width="14"/>
+</svg>
