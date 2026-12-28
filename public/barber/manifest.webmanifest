@@ -1,1 +1,19 @@
-{"id":"/barber/","name":"Chris Barbershop Barber Desk","short_name":"Chris Barber Desk","start_url":"/barber/","scope":"/barber/","display":"standalone","background_color":"#fbf8f0","theme_color":"#b68a3a","description":"Barber queue and appointment manager","icons":[{"src":"https://images.pexels.com/photos/7697667/pexels-photo-7697667.jpeg?auto=compress&cs=tinysrgb&w=512&h=512&fit=crop&crop=faces&v=2","sizes":"512x512","type":"image/jpeg","purpose":"any"},{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "id": "/barber/",
+  "name": "Chris Barbershop Barber Desk",
+  "short_name": "Chris Barber Desk",
+  "start_url": "/barber/",
+  "scope": "/barber/",
+  "display": "standalone",
+  "background_color": "#fbf8f0",
+  "theme_color": "#b68a3a",
+  "description": "Barber queue and appointment manager",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
