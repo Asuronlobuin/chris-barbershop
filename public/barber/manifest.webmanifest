@@ -10,9 +10,9 @@
   "description": "Barber queue and appointment manager",
   "icons": [
     {
-      "src": "/assets/icon.svg",
+      "src": "/assets/chris-barber-icon.png?v=1",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
